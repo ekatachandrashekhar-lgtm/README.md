@@ -1,0 +1,15 @@
+# personal_intro.py
+
+def main():
+    # 1. Use input() to get user information
+    name = input("Enter your name: ")
+    age = input("Enter your age: ")
+    hobby = input("What is your favorite hobby? ")
+
+    # 2. Use variables to store the answers and print a welcome message
+    print("\n--- Welcome Message ---")
+    print(f"Hello {name}! It's great to meet you.")
+    print(f"You are {age} years old and your passion for {hobby} sounds amazing!")
+
+if __name__ == "__main__":
+    main()
